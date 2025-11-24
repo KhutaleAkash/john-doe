@@ -12,3 +12,6 @@ Then you could add a link to it inside `<nav>`:
 ```html
 <a href="#contact">Contact</a>
 ```
+There are four sections in portfolio
+News, about Portfolio and photos
+in that also added the many images in that 
